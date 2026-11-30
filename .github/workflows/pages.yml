@@ -29,6 +29,8 @@ jobs:
           cp elphy-casa/index.html out/index.html
           cp -r elphy-casa/casa out/casa
           rm -f out/index.txt
+          cp -r elphy-casa/duvidas out/duvidas
+          node elphy-casa/juntar-sitemap.mjs out/sitemap.xml elphy-casa/sitemap-duvidas.xml
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out

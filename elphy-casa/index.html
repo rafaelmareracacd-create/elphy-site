@@ -24,7 +24,7 @@
 </head>
 <body>
 <div class="miolo">
-<header class="topo"><img src="/casa/elphy-192.webp" width="40" height="40" alt=""><b>Elphy</b><a class="tag" href="#quando-cai">Quando cai?</a></header>
+<header class="topo"><img src="/casa/elphy-192.webp" width="40" height="40" alt=""><b>Elphy</b><a class="tag" href="#quando-cai">Quando cai?</a><a class="tag" href="/duvidas/" style="margin-left:8px">Dúvidas</a></header>
 
 <main>
 <section class="ola" aria-labelledby="t-ola">
@@ -209,5 +209,6 @@ res.innerHTML=itens.length?itens.join('')+'<li class="obs">13º, Pé-de-Meia, FG
 bs.forEach(function(b){b.onclick=function(){var n=b.getAttribute('aria-pressed')==='true'?null:b.dataset.n;marca(n);try{n===null?localStorage.removeItem('elphy-final'):localStorage.setItem('elphy-final',n)}catch(e){}}});
 try{var g=localStorage.getItem('elphy-final');if(g)marca(g)}catch(e){}
 })();</script>
+<!-- Cloudflare Web Analytics: desligado até o dono mandar o token (variável ELPHY_CF_TOKEN) -->
 </body>
 </html>
