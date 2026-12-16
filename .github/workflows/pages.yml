@@ -29,6 +29,7 @@ jobs:
           cp elphy-casa/index.html out/index.html
           cp -r elphy-casa/casa out/casa
           rm -f out/index.txt
+          cp -r elphy-casa/cnh out/cnh
           cp -r elphy-casa/calculadoras out/calculadoras
           cp -r elphy-casa/como-conferimos out/como-conferimos
           cp -r elphy-casa/fontes out/fontes
