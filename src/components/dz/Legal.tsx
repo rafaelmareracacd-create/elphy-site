@@ -97,7 +97,7 @@ export default function Legal() {
                   O que o Elphy mede
                 </h2>
                 <p style={{ margin: '8px 0 0', fontSize: '16px', lineHeight: '26px', color: '#c9d0ca' }}>
-                  Por enquanto, nada: o site não tem ferramenta de medição nem cookie. Se um dia tiver, entra aqui antes.
+                  Quantas visitas cada página tem, com o Cloudflare Web Analytics, sem cookie. O detalhe está em elphy.com.br/privacidade.
                 </p>
               </div>
               <div style={{ padding: '18px 0', borderTop: '1px solid rgba(255,255,255,.08)' }}>
@@ -173,7 +173,7 @@ export default function Legal() {
         )}
       </div>
       <p style={{ margin: '8px 24px 0', fontFamily: 'var(--fm)', fontSize: '10.5px', color: '#9aa39c' }}>
-        Versão de 23/09/2026
+        Versão de 21/12/2026
       </p>
       <div style={{ flexGrow: '1', minHeight: '40px' }}>
       </div>
