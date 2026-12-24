@@ -24,23 +24,14 @@ jobs:
         env:
           NEXT_PUBLIC_SITE_URL: https://elphy.com.br
           NEXT_PUBLIC_BASE_PATH: ""
-      - name: Casa do Elphy como página inicial (HTML estático de elphy-casa/)
+      - name: Site novo (HTML pronto de elphy-novo/) por cima do antigo
+        # As páginas do assunto antigo continuam respondendo nos mesmos endereços, fora do mapa.
+        # Para voltar à versão anterior: git revert do commit que trouxe elphy-novo/.
         run: |
-          cp elphy-casa/index.html out/index.html
-          cp -r elphy-casa/casa out/casa
           rm -f out/index.txt
-          rm -rf out/privacidade out/busca
-          cp -r elphy-casa/privacidade out/privacidade
-          cp -r elphy-casa/busca out/busca
-          cp -r elphy-casa/cnh out/cnh
-          cp -r elphy-casa/calculadoras out/calculadoras
-          cp -r elphy-casa/como-conferimos out/como-conferimos
-          cp -r elphy-casa/fontes out/fontes
-          cp -r elphy-casa/ilustracoes out/ilustracoes
-          cp -r elphy-casa/og out/og
-          cp -r elphy-casa/quando-cai out/quando-cai
-          cp -r elphy-casa/duvidas out/duvidas
-          node elphy-casa/juntar-sitemap.mjs out/sitemap.xml elphy-casa/sitemap-duvidas.xml
+          rm -rf out/privacidade out/busca out/sobre out/legal
+          cp -r elphy-casa/casa elphy-casa/fontes elphy-casa/ilustracoes elphy-casa/og out/
+          cp -r elphy-novo/. out/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out
